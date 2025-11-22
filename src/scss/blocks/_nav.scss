@@ -1,0 +1,35 @@
+.header__nav {
+}
+.nav {
+}
+.nav__list {
+	font-size: 18px;
+	font-weight: 600;
+	display: flex;
+	gap: 65px;
+}
+.active {
+}
+
+.mobile-nav-btn {
+	--color: #fff;
+	transition: all 0.2s ease-in;
+}
+
+.nav-icon::before {
+	width: 35px;
+	height: 3.3px;
+	// margin-left: 3.3px;
+}
+.nav-icon::after {
+	width: 28.6px;
+	height: 3.3px;
+	// margin-left: 5.3px;
+}
+
+.nav-icon {
+	width: 31.6px;
+	height: 3.3px;
+	// text-align: right;
+	// margin-left: .3px;
+}

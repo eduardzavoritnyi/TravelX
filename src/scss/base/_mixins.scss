@@ -1,0 +1,29 @@
+@mixin mediaBg() {
+	@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+		@content;
+	}
+}
+
+@mixin mediaPc() {
+	@media (max-width: 1700px) {
+		@content;
+	}
+}
+
+@mixin tablet() {
+	@media (max-width: 1420px) {
+		@content;
+	}
+}
+
+@mixin mobile() {
+	@media (max-width: 1180px) {
+		@content;
+	}
+}
+
+@mixin mobileMin() {
+	@media (max-width: 455px) {
+		@content;
+	}
+}

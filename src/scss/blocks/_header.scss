@@ -1,0 +1,19 @@
+.header-nav {
+	width: 100%;
+	padding: 0 70px;
+}
+.header__row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	.logo {
+		width: 155px;
+	}
+}
+
+.header__nav {
+	@include tablet {
+		display: none;
+	}
+}
